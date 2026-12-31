@@ -1,0 +1,39 @@
+{
+    "productName": "CopiRay Label",
+    "version": "0.1.0",
+    "identifier": "com.copiray.label",
+    "build": {
+        "beforeDevCommand": "npm run dev",
+        "devUrl": "http://127.0.0.1:1421",
+        "beforeBuildCommand": "npm run build",
+        "frontendDist": "../dist"
+    },
+    "app": {
+        "windows": [
+            {
+                "title": "CopiRay Label",
+                "width": 1280,
+                "height": 800,
+                "minWidth": 1000,
+                "minHeight": 650,
+                "maximized": true
+            }
+        ],
+        "security": {
+            "csp": null
+        }
+    },
+    "bundle": {
+        "active": true,
+        "targets": "all",
+        "icon": [
+            "icons/branding/copiray-label-icon.png"
+        ]
+    },
+    "plugins": {
+        "updater": {
+            "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDk4MDk2Q0Y3MEQ5RkE5NzgKUldSNHFaOE45MndKbUNSOHRSZ2NzV2JLMWFLc1hKcmE4b3E4TStuV29iVmhmbUc1aVhlQmMzOTYK",
+            "endpoints": ["https://updates.copiray.com/copiray-label/{{target}}-{{arch}}/latest.json"]
+        }
+    }
+}

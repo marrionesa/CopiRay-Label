@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "Permisos básicos de CopiRay Label",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:window:allow-close", "dialog:default", "fs:default", "process:default", "updater:default"]
+}

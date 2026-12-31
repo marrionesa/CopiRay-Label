@@ -1,0 +1,7 @@
+{
+  "version": "0.1.1",
+  "pub_date": "2026-12-31T00:00:00Z",
+  "url": "https://updates.copiray.com/copiray-label/linux-x86_64/CopiRay.Label_0.1.1_amd64.AppImage",
+  "signature": "FIRMA_GENERADA_POR_TAURI_SIGNER",
+  "notes": "Mejoras y correcciones de CopiRay Label."
+}

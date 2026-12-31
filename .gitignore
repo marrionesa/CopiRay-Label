@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Vite and Tauri build output
+dist/
+src-tauri/target/
+*.tsbuildinfo
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+INTERNO.md
+README_dev.md
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Coverage and logs
+coverage/
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local editor and runtime data
+.vscode/
+.idea/
+*.sqlite
+*.sqlite3
+*.db
