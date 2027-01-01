@@ -385,7 +385,7 @@ fn get_license_state(state: tauri::State<'_, QueueState>) -> Result<LicenseState
             let envelope: LicenseEnvelope =
                 serde_json::from_str(&raw).map_err(|_| "Licencia almacenada corrupta")?;
             verify_license(&envelope)?;
-            Ok(license_state_from_payload(envelope.payload, "cache local"))
+            Ok(license_state_from_payload(envelope.payload, "online"))
         }
         None => Ok(default_license_state()),
     }
@@ -405,6 +405,14 @@ fn install_license(
     )
     .map_err(|e| e.to_string())?;
     Ok(license_state_from_payload(envelope.payload, "online"))
+}
+
+#[tauri::command]
+fn clear_license(state: tauri::State<'_, QueueState>) -> Result<LicenseState, String> {
+    let db = state.0.lock().map_err(|_| "Base de datos bloqueada")?;
+    db.execute("DELETE FROM license_state WHERE id = 1", [])
+        .map_err(|e| e.to_string())?;
+    Ok(default_license_state())
 }
 
 #[tauri::command]
@@ -723,6 +731,7 @@ pub fn run() {
             delete_printer_profile,
             get_license_state,
             install_license,
+            clear_license,
             feature_available
         ])
         .setup(|app| {

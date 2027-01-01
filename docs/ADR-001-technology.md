@@ -1,26 +1,20 @@
-# ADR-001: plataforma de escritorio
-
-**Estado:** aceptada
-**Alcance:** editor, validación, licencias y salida de impresión
+# ADR-001: plataforma inicial
 
 ## Decisión
 
-CopiRay Label usa **Tauri 2 + React + TypeScript + Rust**, con SQLite para el estado local de cola, perfiles de impresora y licencia cacheada.
+CopiRay Label usará **Tauri 2 + React + TypeScript + Rust**, con SQLite como almacenamiento local candidato.
 
 ## Motivos
 
-- Tauri mantiene una aplicación de escritorio ligera y multiplataforma.
-- React y TypeScript permiten una interfaz densa y mantenible para el editor.
-- Rust concentra validación, generación ZPL, persistencia, RAW TCP y verificación Ed25519.
-- La interfaz nunca es la autoridad para permisos premium ni para validar documentos.
-- SQLite ofrece un estado local transaccional sin depender de un servidor para trabajar después de activar.
+- Tauri permite una interfaz densa y productiva con tecnologías web, manteniendo un binario y consumo menores que Electron.
+- Rust ofrece límites claros para persistencia, validación, impresión RAW/ZPL y acceso a dispositivos.
+- La interfaz no hablará directamente con impresoras: se comunicará con comandos y servicios nativos tipados.
+- Windows es la plataforma inicial; los adaptadores de impresión se mantendrán separados para habilitar Linux/CUPS después.
 
-## Consecuencias
+## Alternativas
 
-- El desarrollo web con Vite sirve la interfaz, pero la impresión y la persistencia nativas requieren `npm run dev:tauri`.
-- La activación necesita conexión al backend Medusa; después, el sobre firmado queda disponible localmente.
-- La integración con spoolers del sistema y SDK propietarios queda aislada para futuras fases.
+Avalonia/.NET es una alternativa sólida para integración profunda con Windows Print Spooler y SDK propietarios. WPF reduce riesgo en Windows pero limita la ruta multiplataforma. Electron acelera el prototipado, pero tiene mayor consumo y superficie de distribución.
 
-## Alternativas consideradas
+## Alcance actual
 
-Avalonia/.NET y WPF ofrecen una integración Windows más profunda, pero reducen la ruta multiplataforma. Electron acelera el prototipo, aunque con mayor consumo y superficie de distribución.
+Esta primera base implementa la carcasa visual del editor y un modelo de elementos en memoria. La persistencia `.crlabel`, renderizador, validación y motor de impresión deben integrarse por fases, sin presentar el lienzo como impresión física confirmada.

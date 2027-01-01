@@ -1,23 +1,27 @@
-# Estado de la interfaz
+# Estado de interfaz frente al skill prompt
 
-## Disponible en la versión actual
+## Integrado
 
-- Editor WYSIWYG con elementos, capas, arrastre, guías, zoom, undo/redo y medidas en milímetros.
-- Menús de archivos, plantillas, datos, producción, impresión y ayuda.
-- Plantillas de producto, almacén, expedición y lote.
-- Guardado, apertura y exportación `.crlabel`.
-- Paleta de códigos, validación nativa, generación ZPL y cola SQLite.
-- Perfiles de impresora RAW TCP, prueba de conexión y selección de impresora activa.
-- Modal de licencia con activación online contra Medusa y reflejo de la edición activa.
-- Ayuda integrada, actualizaciones firmadas y tema visual de escritorio.
+- Editor WYSIWYG base con elementos, capas, selección y arrastre.
+- Evitación de solapamientos y posiciones X/Y en milímetros.
+- Menús superiores desplegables y menú contextual.
+- Guardado local y exportación `.crlabel`.
+- Undo/redo, zoom y tema visual.
+- Validación nativa, generación ZPL y cola SQLite.
+- Perfiles de impresora y adaptador RAW TCP.
+- Ediciones Standard, Professional e Industrial modeladas en Rust.
+- Verificación Ed25519 de licencias instaladas.
 
-## Pendiente o parcial
+## Pendiente de interfaz
 
-- Importación XLSX real y vinculación de columnas a variables.
-- Formularios de operario, producción masiva y contadores.
-- Herramientas avanzadas del editor: selección múltiple, agrupación, alineación y bloqueo.
-- UI completa para automatización, API local e integraciones Industrial.
-- Descubrimiento de impresoras y spooler nativo del sistema operativo.
-- Confirmación física de trabajos y previsualización final dependiente del driver.
+- Pantalla de activación/licencia y selector de edición.
+- Biblioteca de plantillas y documentos recientes.
+- Gestión visual de variables y fuentes CSV/XLSX.
+- Modo producción con formulario de operario.
+- Pantalla de impresoras, diagnóstico y prueba de impresión.
+- Cola e historial de trabajos visibles.
+- Herramientas avanzadas del editor: selección múltiple, agrupación, alineación, rotación, bloqueo, reglas y guías.
+- Elementos visuales completos: imágenes, formas, Data Matrix, PDF417 y GS1.
+- Previsualización de impresión.
 
-Las capacidades de suscripción se resuelven en Rust mediante `feature_available`. Ninguna pantalla debe habilitar una acción premium sin consultar el estado verificado.
+Las capacidades de licencia se resuelven en Rust mediante `feature_available`; la UI no debe ser la autoridad de seguridad. Las pantallas Professional e Industrial deben consultar esa capacidad antes de ejecutar acciones.
