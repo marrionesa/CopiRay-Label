@@ -10,6 +10,10 @@ Aplicación profesional para diseñar, automatizar e imprimir etiquetas industri
 
 </div>
 
+## Sitio web
+
+La presentación pública de CopiRay Label está disponible en [marrionesa.github.io/CopiRay-Label](https://marrionesa.github.io/CopiRay-Label/). Es un sitio estático servido mediante GitHub Pages y se publica manualmente desde el workflow **CopiRay Label website** en GitHub Actions.
+
 ## Qué es CopiRay Label
 
 CopiRay Label reúne diseño, datos, validación e impresión en un único espacio de trabajo. Convierte la información de productos, lotes, palés y expediciones en etiquetas claras y listas para producción, con control sobre cada milímetro del resultado.
