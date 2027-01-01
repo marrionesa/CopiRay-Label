@@ -10,6 +10,12 @@ Aplicación profesional para diseñar, automatizar e imprimir etiquetas industri
 
 </div>
 
+## Empieza gratis y amplía cuando lo necesites
+
+CopiRay Label incluye una edición **Standard gratuita**, sin límite de tiempo, para diseñar etiquetas, reutilizar plantillas, trabajar con códigos y variables manuales, validar documentos y preparar la impresión local. No es una demo con funciones bloqueadas por caducidad: es el punto de entrada permanente para el flujo de diseño e impresión.
+
+Cuando la operación necesita trabajar con datos de producción o automatizar procesos, puedes activar una licencia de pago **Professional** o **Industrial**. La licencia se genera desde el panel de administración de CopiRay y se activa en la aplicación con una clave online; después queda verificada localmente para poder seguir trabajando sin conexión. Cambiar de edición no requiere reinstalar CopiRay Label.
+
 ## La etiqueta correcta en cada paso de tu operación
 
 CopiRay Label reúne diseño, datos, validación e impresión en un único espacio de trabajo. Convierte la información de productos, lotes, palés y expediciones en etiquetas claras y listas para producción, con control sobre cada milímetro del resultado.
@@ -58,7 +64,7 @@ Empieza con una plantilla y adáptala a tu producto, lote o expedición. El resu
 
 ## Capacidades por edición
 
-| | Standard | Professional | Industrial |
+| | Standard (gratis) | Professional (licencia) | Industrial (licencia) |
 | --- | :---: | :---: | :---: |
 | Diseño visual y plantillas | ✓ | ✓ | ✓ |
 | Texto, variables, fechas, imágenes y formas | ✓ | ✓ | ✓ |
@@ -71,7 +77,7 @@ Empieza con una plantilla y adáptala a tu producto, lote o expedición. El resu
 | Automatización y API local | — | — | ✓ |
 | Integraciones avanzadas y múltiples dispositivos | — | — | ✓ |
 
-La suscripción se activa online con una clave CopiRay. Al cambiar de edición, el cliente vuelve a validar la misma clave y recibe las capacidades correspondientes sin reinstalar la aplicación.
+Standard permite empezar sin comprar una licencia. Professional e Industrial son ampliaciones de pago que desbloquean las capacidades correspondientes mediante la licencia firmada. La disponibilidad de cada conector se publica en la [matriz de funcionalidades](docs/FEATURE_MATRIX.md): el editor, los documentos `.crlabel`, los códigos, la validación, ZPL y el núcleo de impresión local están implementados; los adaptadores XLSX, el modo de producción, la automatización, la API, las integraciones avanzadas y el soporte multidispositivo continúan evolucionando.
 
 ## Diseñada para crecer contigo
 
@@ -98,11 +104,11 @@ CopiRay Label incluye ayuda integrada para que el equipo pueda consultar el edit
 - Validación de licencias mediante firma digital.
 - Distribución y actualizaciones firmadas.
 
-## ¿Quieres ver CopiRay Label en tu operación?
+## Un punto de entrada para cada operación
 
-Solicita una demostración y te ayudaremos a elegir la edición, las plantillas y el flujo de impresión que encajan con tu negocio.
+Empieza con Standard y crea tu primer flujo de etiquetado sin coste. Cuando necesites importar datos, producir lotes o conectar procesos y dispositivos, activa Professional o Industrial desde tu licencia CopiRay.
 
-**CopiRay Label — identificación industrial con control de principio a fin.**
+**CopiRay Label — diseño industrial local, con una ruta clara para crecer.**
 
 ---
 
